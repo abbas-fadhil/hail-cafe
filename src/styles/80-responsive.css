@@ -1,0 +1,99 @@
+@media (max-width: 900px) {
+  .top nav {
+    gap: 16px;
+    min-height: 60px;
+  }
+  .links,
+  .long {
+    display: none !important;
+  }
+  .short {
+    display: inline;
+  }
+  .menu {
+    display: block;
+  }
+  .top .book {
+    min-width: 44px;
+    padding-inline: 16px;
+    border-radius: 99px;
+    background: var(--accent);
+    color: var(--ink);
+    line-height: 40px;
+    text-shadow: none !important;
+  }
+  .top.past nav {
+    padding-inline: 14px;
+  }
+  .hero .photo {
+    inset: 0 0 auto;
+    height: 72%;
+    background-position: 8% 50%;
+  }
+  .hero::after {
+    background:
+      linear-gradient(#08110c80, transparent 22%),
+      linear-gradient(0deg, var(--night) 12%, #0a140ed9 40%, transparent 72%);
+  }
+  .copy {
+    width: 100%;
+  }
+  h1,
+  [dir="ltr"] h1 {
+    font-size: clamp(42px, 11.8vw, 84px);
+  }
+  .rail {
+    inset-inline: var(--gut);
+    width: auto;
+  }
+  .cue {
+    display: none;
+  }
+  .journey .steps {
+    grid-template-columns: 1fr;
+  }
+  .motion .journey .step {
+    inset-inline: var(--gut);
+    width: auto;
+    inset-block-start: 76%;
+  }
+  .drinks .wrap,
+  .story .wrap,
+  .visit .wrap {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .slip {
+    grid-row: auto;
+    grid-column: auto;
+  }
+  .cupstage {
+    grid-row: auto;
+    width: min(100%, 340px);
+    margin-block: 8px 12px;
+  }
+  [dir] .hang,
+  [dir] .vcopy {
+    grid-column: 1;
+    grid-row: auto;
+  }
+  .hang {
+    padding-top: 100px;
+  }
+  .ptext {
+    width: auto;
+    inset-inline-end: var(--gut);
+    inset-block-end: 11vh;
+  }
+  .table {
+    background-position: 24% 50%;
+  }
+  .story h2 {
+    font-size: 54vw;
+  }
+  .window .photo {
+    --shift: -6%;
+  }
+  .window::after {
+    background: linear-gradient(0deg, #08110ce6, transparent 65%);
+  }
+}

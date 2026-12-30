@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="{{lang}}" dir="{{dir}}">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>{{title}}</title>
+    <meta name="description" content="{{desc}}" />
+    <meta name="theme-color" content="#0a140e" />
+    <style>{{css}}</style>
+  </head>
+  <body>
+    <a class="skip" href="#main">{{skip}}</a>
+    <header class="top">
+      <nav aria-label="{{brand}}">
+        <a class="mark" href="#top">{{brand}}</a>
+        <div class="links">
+          <a href="#menu">{{n_menu}}</a><a href="#place">{{n_place}}</a><a href="#story">{{n_story}}</a
+          ><a href="{{other}}" lang="{{otherLang}}" hreflang="{{otherLang}}">{{otherLabel}}</a>
+        </div>
+        <details class="menu">
+          <summary>{{menu}}</summary>
+          <div>
+            <a href="#menu">{{n_menu}}</a><a href="#place">{{n_place}}</a><a href="#story">{{n_story}}</a
+            ><a href="{{other}}" lang="{{otherLang}}">{{otherLabel}}</a>
+          </div>
+        </details>
+        <a class="book" href="#visit"
+          ><span class="long">{{cta}}</span><span class="short">{{cta_s}}</span></a
+        >
+      </nav>
+    </header>
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="photo burst" role="img" aria-hidden="true"></div>
+        <canvas class="dust" aria-hidden="true"></canvas>
+        <div class="copy">
+          <p class="eyebrow">{{eyebrow}}</p>
+          <h1 aria-label="{{h1_plain}}">{{h1_words}}</h1>
+          <p class="intro">{{intro}}</p>
+          <div class="acts">
+            <a class="btn" href="#visit">{{cta}}</a><a class="txt" href="#menu">{{second}}</a>
+          </div>
+        </div>
+        <p class="cue" aria-hidden="true">{{scroll}}<i></i></p>
+      </section>
+
+      <section class="journey" id="journey" aria-label="{{j_label}}">
+        <div class="stage">
+          <canvas aria-hidden="true"></canvas>
+          <ol class="steps">
+            <li class="step">
+              <img src="{{img_pod}}" alt="" />
+              <h2>{{j1t}}</h2>
+              <p>{{j1}}</p>
+            </li>
+            <li class="step">
+              <img src="{{img_open}}" alt="" />
+              <h2>{{j2t}}</h2>
+              <p>{{j2}}</p>
+            </li>
+            <li class="step">
+              <img src="{{img_bean}}" alt="" />
+              <h2>{{j3t}}</h2>
+              <p>{{j3}}</p>
+            </li>
+            <li class="step">
+              <img src="{{img_cup}}" alt="" />
+              <h2>{{j4t}}</h2>
+              <p>{{j4}}</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="cmenu" id="menu">
+        <div class="wrap">
+          <div class="mhead">
+            <h2>{{m_h}}</h2>
+            <p>{{m_p}}</p>
+          </div>
+          {{menu_tabs}}
+          {{menu_panels}}
+          <p class="demo">{{m_demo}}</p>
+        </div>
+      </section>
+
+      <section class="drinks" id="drinks">
+        <div class="wrap">
+          <div class="dhead">
+            <h2>{{d_h}}</h2>
+            <p>{{d_p}}</p>
+          </div>
+          <div class="cupstage" aria-hidden="true">
+            <div class="ring"></div>
+            <div class="cup"><img src="{{img_cup}}" alt="" /><i class="milk"></i></div>
+          </div>
+          <form class="slip" id="slip" data-t="{{taste}}">
+            <h3>{{d_slip}}</h3>
+            <fieldset>
+              <legend>{{d_type}}</legend>
+              <label><input type="radio" name="t" value="1" checked /><span>{{d_t1}}</span></label
+              ><label><input type="radio" name="t" value="2" /><span>{{d_t2}}</span></label
+              ><label><input type="radio" name="t" value="3" /><span>{{d_t3}}</span></label>
+            </fieldset>
+            <div class="field">
+              <label for="hl">{{d_hail}}</label
+              ><input id="hl" type="range" min="1" max="3" value="2" step="1" /><output id="hlo" for="hl"
+                >{{d_l2}}</output
+              >
+            </div>
+            <fieldset>
+              <legend>{{d_sugar}}</legend>
+              <label><input type="radio" name="s" value="1" checked /><span>{{d_s1}}</span></label
+              ><label><input type="radio" name="s" value="2" /><span>{{d_s2}}</span></label
+              ><label><input type="radio" name="s" value="3" /><span>{{d_s3}}</span></label>
+            </fieldset>
+            <p class="result" id="result" aria-live="polite"></p>
+            <button type="submit" class="btn dark">{{d_copy}}</button>
+            <p class="status" id="status" role="status"></p>
+          </form>
+          <p class="note">{{d_note}}</p>
+        </div>
+      </section>
+
+      <section class="place" id="place">
+        <div class="stage">
+          <div class="window"><div class="photo table" role="img" aria-label="{{p_cap}}"></div></div>
+          <div class="ptext">
+            <h2>{{p_lines}}</h2>
+            <p>{{p_p}}</p>
+          </div>
+          <small>{{p_cap}}</small>
+        </div>
+      </section>
+
+      <section class="about-us" id="about">
+        <div class="wrap">
+          <div class="intro-text">
+            <div>
+              <h2>{{a_h}}</h2>
+              <p class="lead">{{a_p}}</p>
+            </div>
+            <ul>
+              <li>{{a_f1}}</li>
+              <li>{{a_f2}}</li>
+              <li>{{a_f3}}</li>
+            </ul>
+          </div>
+          <div class="rooms">
+            <figure>
+              <div><img src="{{img_courtyard}}" alt="{{p_cap}}" loading="lazy" width="1672" height="941" /></div>
+              <figcaption>{{a_c1}}</figcaption>
+            </figure>
+            <figure>
+              <div><img src="{{img_bar}}" alt="{{p_cap}}" loading="lazy" width="1672" height="941" /></div>
+              <figcaption>{{a_c2}}</figcaption>
+            </figure>
+            <figure>
+              <div><img src="{{img_corner}}" alt="{{p_cap}}" loading="lazy" width="1672" height="941" /></div>
+              <figcaption>{{a_c3}}</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="story" id="story">
+        <div class="wrap">
+          <h2 lang="ar" dir="rtl"><span>{{s_h}}</span></h2>
+          <div class="def">
+            <p class="kind">{{s_type}}</p>
+            <p class="big">{{s_def}}</p>
+            <p>{{s_p}}</p>
+            <p class="say">{{s_say}}</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="visit" id="visit">
+        <div class="photo pour" aria-hidden="true"></div>
+        <div class="wrap">
+          <div class="vcopy">
+            <h2>{{v_h}}</h2>
+            <p>{{v_p}}</p>
+          </div>
+          <div class="hang">
+            <div class="sign">
+              <b>{{v_sign}}</b>
+              <dl>
+                <div>
+                  <dt>{{v_addr}}</dt>
+                  <dd>{{address}}</dd>
+                </div>
+                <div>
+                  <dt>{{v_hours}}</dt>
+                  <dd>{{hours}}</dd>
+                </div>
+              </dl>
+              {{map}}
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <a class="mark" href="#top">{{brand}}</a>
+      <nav aria-label="{{menu}}">
+        <a href="#menu">{{n_menu}}</a><a href="#place">{{n_place}}</a><a href="#story">{{n_story}}</a
+        ><a href="{{other}}" lang="{{otherLang}}">{{otherLabel}}</a>
+      </nav>
+      <a href="#top">{{f_top}} ↑</a>
+      <p class="by">{{f_by}} <b>{{f_name}}</b></p>
+      <p>{{f_demo}}</p>
+    </footer>
+    <dialog class="sheet" aria-labelledby="sheet-name">
+      <img alt="" />
+      <div class="sbody">
+        <h3 id="sheet-name"></h3>
+        <p class="other" lang="{{otherLang}}"></p>
+        <p class="about"></p>
+        <p class="facts"></p>
+        <fieldset>
+          <legend>{{m_extras}}</legend>
+        </fieldset>
+        <p class="sum"><span>{{m_total}}</span><output aria-live="polite"></output></p>
+      </div>
+      <button type="button" class="shut" autofocus aria-label="{{m_close}}">×</button>
+    </dialog>
+    <script type="application/json" id="menu-data">{{menu_data}}</script>
+    <script type="application/json" id="data">{{data}}</script>
+    <script>{{js}}</script>
+  </body>
+</html>

@@ -1,0 +1,147 @@
+/* header 06: open overlay, then a compact bar */
+.top {
+  position: fixed;
+  z-index: 20;
+  inset: 0 0 auto;
+  pointer-events: none;
+  padding-top: 14px;
+}
+.top nav {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: clamp(18px, 2.4vw, 36px);
+  width: 100%;
+  min-height: 72px;
+  margin-inline: auto;
+  padding-inline: var(--gut);
+  transition:
+    width 0.75s ease-in-out,
+    background-color 0.4s,
+    color 0.3s,
+    min-height 0.3s,
+    padding 0.5s;
+}
+.top.past nav {
+  width: min(var(--bar, 1120px), 100% - 24px); /* --bar: the width of the content, measured in hail.js */
+  min-height: 56px;
+  gap: 28px;
+  padding-inline: 24px;
+  border-radius: 14px;
+  /* Glass: the page shows through, blurred. The dimming keeps the light text readable. */
+  background: linear-gradient(#f5efe024, #f5efe00a 45%, #f5efe014), #10231a66;
+  box-shadow:
+    inset 0 0 0 1px #f5efe02e,
+    inset 0 1px 0 #f5efe052,
+    0 14px 38px #0005;
+  -webkit-backdrop-filter: blur(20px) saturate(1.7) brightness(0.38);
+  backdrop-filter: blur(20px) saturate(1.7) brightness(0.38);
+}
+.mark {
+  font: 700 38px/1.35 var(--disp);
+  text-decoration: none;
+  margin-inline-end: auto;
+}
+.top.past .mark {
+  font-size: 30px;
+}
+.top .links {
+  display: flex;
+  gap: clamp(18px, 2.4vw, 36px);
+}
+.top :is(.links a, .book) {
+  font: 600 16px/44px var(--sans);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.top:not(.past) :is(.links a, .book, summary) {
+  text-shadow:
+    0 1px 4px #000c,
+    0 0 16px #000c;
+}
+.top :is(.links a, .book):hover {
+  text-decoration: underline;
+  text-underline-offset: 7px;
+}
+.book {
+  color: var(--accent);
+}
+.short,
+.menu {
+  display: none;
+}
+.menu {
+  position: relative;
+}
+.menu summary {
+  list-style: none;
+  cursor: pointer;
+  font: 600 15px/44px var(--sans);
+}
+.menu summary::before {
+  content: "";
+  display: inline-block;
+  width: 16px;
+  height: 6px;
+  margin-inline-end: 9px;
+  border-block: 2px solid;
+  vertical-align: 2px;
+}
+.menu summary::-webkit-details-marker {
+  display: none;
+}
+.menu div {
+  position: absolute;
+  inset-block-start: 52px;
+  inset-inline-end: 0;
+  min-width: 190px;
+  background: var(--paper);
+  color: var(--ink);
+  padding: 8px;
+  border-radius: 12px;
+  box-shadow: 0 20px 50px #0007;
+}
+.menu div a {
+  display: block;
+  padding: 10px 14px;
+  border-radius: 7px;
+  text-decoration: none;
+  text-shadow: none;
+}
+.menu div a:is(:hover, :focus-visible) {
+  background: #e6dfc9;
+}
+.top:not(.past) .mark {
+  text-shadow:
+    0 1px 5px #000c,
+    0 0 20px #000c;
+}
+/* The section being read */
+.top .links a[aria-current],
+.top .book[aria-current] {
+  text-decoration: underline 2px var(--accent);
+  text-underline-offset: 9px;
+}
+.menu div a[aria-current] {
+  font-weight: 600;
+  box-shadow: inset calc(-3px * var(--m)) 0 var(--leaf);
+}
+/* Light glass over the cream sections */
+.top.past.light nav {
+  background: linear-gradient(#ffffffa6, #ffffff4d 45%, #ffffff73), #f5efe0b8;
+  color: var(--ink);
+  -webkit-backdrop-filter: blur(20px) saturate(1.5);
+  backdrop-filter: blur(20px) saturate(1.5);
+  box-shadow:
+    inset 0 0 0 1px #ffffffb3,
+    0 0 0 1px #14261b14,
+    0 14px 34px #14261b26;
+}
+@media (min-width: 901px) {
+  .top.past.light .book {
+    color: #435e22;
+  }
+}
+.top.past .links {
+  gap: 28px;
+}

@@ -1,0 +1,23 @@
+/* Reset core block layout inside the Hail page */
+.hail .wp-block-cover {
+  direction: inherit;
+  display: block;
+  justify-content: normal;
+  align-items: normal;
+  padding: 0;
+  min-height: 0;
+  color: inherit;
+}
+.hail .wp-block-cover__background {
+  display: none;
+}
+.hail .wp-block-cover > .wp-block-cover__inner-container {
+  direction: inherit;
+  display: contents;
+}
+.hail figure {
+  margin: 0;
+}
+.hail main > * {
+  margin-block: 0;
+}

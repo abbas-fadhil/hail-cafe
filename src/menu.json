@@ -1,0 +1,216 @@
+{
+  "extras": {
+    "shot": { "price": 1500, "ar": "جرعة إسبريسو إضافية", "en": "Extra espresso shot" },
+    "almond": { "price": 1500, "ar": "حليب اللوز", "en": "Almond milk" },
+    "oat": { "price": 1500, "ar": "حليب الشوفان", "en": "Oat milk" },
+    "lactose_free": { "price": 1000, "ar": "حليب خالي اللاكتوز", "en": "Lactose-free milk" },
+    "caramel": { "price": 1000, "ar": "صوص كراميل", "en": "Caramel sauce" },
+    "chocolate": { "price": 1000, "ar": "صوص شوكولاتة", "en": "Chocolate sauce" },
+    "pistachio": { "price": 2000, "ar": "صوص فستق", "en": "Pistachio sauce" },
+    "cream": { "price": 1000, "ar": "كريمة إضافية", "en": "Extra cream" },
+    "ice_cream": { "price": 2000, "ar": "كرة آيس كريم", "en": "Scoop of ice cream" },
+    "large": { "price": 1500, "ar": "تكبير حجم المشروب", "en": "Make it large" }
+  },
+  "groups": {
+    "milky": ["shot", "almond", "oat", "lactose_free", "caramel", "chocolate", "pistachio", "cream", "large"],
+    "milk": ["almond", "oat", "lactose_free", "pistachio", "cream", "large"],
+    "black": ["shot", "large"],
+    "espresso": ["shot"],
+    "fresh": ["large"],
+    "smoothie": ["cream", "ice_cream", "large"],
+    "dessert": ["caramel", "chocolate", "pistachio", "cream", "ice_cream"]
+  },
+  "tags": {
+    "best": { "ar": "الأكثر طلباً", "en": "Most ordered" },
+    "barista": { "ar": "اختيار الباريستا", "en": "Barista's choice" },
+    "no_coffee": { "ar": "بدون قهوة", "en": "No coffee" },
+    "signature": { "ar": "توقيع هيل", "en": "Hail signature" }
+  },
+  "categories": [
+    {
+      "id": "signature",
+      "ar": { "name": "توقيع هيل", "line": "مشروبات خاصة بالكافيه مستوحاة من النكهات العراقية." },
+      "en": { "name": "Hail Signature", "line": "House drinks inspired by Iraqi flavours." },
+      "items": [
+        {
+          "price": 6500, "ml": 300, "serve": "both", "tag": "best", "extras": "milky",
+          "ar": { "name": "لاتيه هيل", "text": "إسبريسو غني ممزوج بالحليب الكريمي والهيل الأخضر المطحون، تعلوه رغوة ناعمة ورشة فستق حلبي." },
+          "en": { "name": "Hail Latte", "text": "Rich espresso with creamy milk and ground green cardamom, topped with soft foam and a sprinkle of pistachio." }
+        },
+        {
+          "price": 7000, "ml": 250, "serve": "hot", "extras": "milky",
+          "ar": { "name": "مزاج بغداد", "text": "قهوة مختصة ممزوجة بدبس التمر والحليب المبخر، مع لمسة قرفة تمنحها حلاوة شرقية دافئة." },
+          "en": { "name": "Baghdad Mood", "text": "Specialty coffee with date syrup and steamed milk, and a touch of cinnamon for a warm sweetness." }
+        },
+        {
+          "price": 6500, "ml": 400, "serve": "cold", "extras": "fresh",
+          "ar": { "name": "غروب دجلة", "text": "طبقات من المانجو والباشن فروت وعصير البرتقال الطبيعي، مع الثلج المجروش وأوراق النعناع." },
+          "en": { "name": "Tigris Sunset", "text": "Layers of mango, passion fruit and fresh orange juice, with crushed ice and mint leaves." }
+        },
+        {
+          "price": 8000, "ml": 350, "serve": "cold", "tag": "barista", "extras": "milky",
+          "ar": { "name": "فستق هيل", "text": "إسبريسو مزدوج مع كريمة الفستق الحلبي والحليب البارد، مغطى برغوة الهيل وحبات الفستق المجروشة." },
+          "en": { "name": "Hail Pistachio", "text": "Double espresso with pistachio cream and cold milk, under cardamom foam and crushed pistachios." }
+        },
+        {
+          "price": 6000, "ml": 350, "serve": "cold", "tag": "no_coffee", "extras": "milk",
+          "ar": { "name": "ورد الرافدين", "text": "حليب بارد مع ماء الورد الطبيعي والفانيلا وكريمة الحليب، مزين ببتلات الورد المجففة." },
+          "en": { "name": "Mesopotamian Rose", "text": "Cold milk with natural rose water, vanilla and cream, finished with dried rose petals." }
+        },
+        {
+          "price": 7500, "ml": 400, "serve": "cold", "extras": "milky",
+          "ar": { "name": "ليالي العمارة", "text": "شوكولاتة داكنة مع الإسبريسو والكراميل المملح، تعلوها كريمة باردة ورشة كاكاو." },
+          "en": { "name": "Amarah Nights", "text": "Dark chocolate with espresso and salted caramel, topped with cold cream and a dusting of cocoa." }
+        }
+      ]
+    },
+    {
+      "id": "hot",
+      "ar": { "name": "المشروبات الساخنة", "line": "من الإسبريسو إلى استكان الچاي." },
+      "en": { "name": "Hot Drinks", "line": "From espresso to a glass of Iraqi tea." },
+      "items": [
+        {
+          "price": 3000, "ml": 30, "extras": "espresso",
+          "ar": { "name": "إسبريسو", "text": "جرعة مركزة من البن المحمص الطازج، بقوام كثيف وطبقة كريما ذهبية ونكهة قوية." },
+          "en": { "name": "Espresso", "text": "A concentrated shot of freshly roasted coffee, full-bodied and bold with golden crema." }
+        },
+        {
+          "price": 4000, "ml": 250, "extras": "black",
+          "ar": { "name": "أمريكانو", "text": "إسبريسو مزدوج مع الماء الساخن لمحبي القهوة السوداء بطعم واضح ومتوازن." },
+          "en": { "name": "Americano", "text": "Double espresso with hot water, for those who like their coffee black, clear and balanced." }
+        },
+        {
+          "price": 5000, "ml": 200, "extras": "milky",
+          "ar": { "name": "كابتشينو", "text": "إسبريسو مع حليب مبخر وطبقة كثيفة من الرغوة المخملية، مع رشة كاكاو اختيارية." },
+          "en": { "name": "Cappuccino", "text": "Espresso with steamed milk and a thick layer of velvety foam, with cocoa on top if you like." }
+        },
+        {
+          "price": 5500, "ml": 180, "extras": "milky",
+          "ar": { "name": "فلات وايت", "text": "إسبريسو مزدوج مع طبقة رقيقة من الحليب المخملي، حتى تبقى نكهة القهوة واضحة بكل رشفة." },
+          "en": { "name": "Flat White", "text": "Double espresso under a thin layer of velvety milk, so the coffee stays clear in every sip." }
+        },
+        {
+          "price": 3500, "ml": 90, "extras": null,
+          "ar": { "name": "قهوة عراقية بالهيل", "text": "بن مطحون ناعم يُحضّر على نار هادئة مع الهيل الأخضر، ويُقدّم مع تمرتين." },
+          "en": { "name": "Iraqi Coffee", "text": "Finely ground coffee brewed slowly over low heat with green cardamom, served with two dates." }
+        },
+        {
+          "price": 2000, "ml": 150, "extras": null,
+          "ar": { "name": "چاي عراقي", "text": "چاي أسود مخدّر على الطريقة العراقية التقليدية مع حبات الهيل، يُقدّم باستكان زجاجي." },
+          "en": { "name": "Iraqi Tea", "text": "Black tea steeped the traditional Iraqi way with cardamom pods, served in a glass istikan." }
+        }
+      ]
+    },
+    {
+      "id": "iced",
+      "ar": { "name": "القهوة المثلجة", "line": "إسبريسو طازج، وثلج، ونهار طويل." },
+      "en": { "name": "Iced Coffee", "line": "Fresh espresso, ice and a long day." },
+      "items": [
+        {
+          "price": 5500, "ml": 350, "extras": "milky",
+          "ar": { "name": "آيس لاتيه", "text": "إسبريسو طازج يُسكب فوق الحليب البارد ومكعبات الثلج، بطعم خفيف وقوام ناعم." },
+          "en": { "name": "Iced Latte", "text": "Fresh espresso poured over cold milk and ice, light in taste and smooth in texture." }
+        },
+        {
+          "price": 6500, "ml": 350, "tag": "best", "extras": "milky",
+          "ar": { "name": "سبانش لاتيه", "text": "مزيج من الإسبريسو والحليب المكثف المحلى والحليب البارد، بنكهة غنية وحلاوة متوازنة." },
+          "en": { "name": "Spanish Latte", "text": "Espresso with sweetened condensed milk and cold milk, rich with a balanced sweetness." }
+        },
+        {
+          "price": 7000, "ml": 400, "extras": "milky",
+          "ar": { "name": "آيس كراميل ماكياتو", "text": "طبقات من الحليب والفانيلا والإسبريسو، مع خطوط من صوص الكراميل على سطح المشروب." },
+          "en": { "name": "Iced Caramel Macchiato", "text": "Layers of milk, vanilla and espresso, with lines of caramel sauce across the top." }
+        },
+        {
+          "price": 7000, "ml": 400, "extras": "milky",
+          "ar": { "name": "آيس موكا", "text": "شوكولاتة بلجيكية مذابة مع الإسبريسو والحليب والثلج، مغطاة برقائق الشوكولاتة." },
+          "en": { "name": "Iced Mocha", "text": "Melted Belgian chocolate with espresso, milk and ice, covered in chocolate shavings." }
+        },
+        {
+          "price": 6000, "ml": 300, "extras": "black",
+          "ar": { "name": "كولد برو", "text": "قهوة تُستخلص بالماء البارد لمدة 16 ساعة للحصول على مذاق سلس ونكهات واضحة." },
+          "en": { "name": "Cold Brew", "text": "Coffee steeped in cold water for 16 hours, for a smooth taste and clear flavours." }
+        },
+        {
+          "price": 7500, "ml": 400, "extras": "milky",
+          "ar": { "name": "آيس وايت موكا", "text": "شوكولاتة بيضاء كريمية ممزوجة بالإسبريسو والحليب البارد، مع رغوة الفانيلا." },
+          "en": { "name": "Iced White Mocha", "text": "Creamy white chocolate with espresso and cold milk, topped with vanilla foam." }
+        }
+      ]
+    },
+    {
+      "id": "fresh",
+      "ar": { "name": "العصائر والمنعشات", "line": "فواكه ونعناع وثلج مجروش." },
+      "en": { "name": "Refreshers", "line": "Fruit, mint and crushed ice." },
+      "items": [
+        {
+          "price": 5000, "ml": 450, "extras": "fresh",
+          "ar": { "name": "موهيتو كلاسيك", "text": "ليمون أخضر طازج مع أوراق النعناع والسكر والمياه الغازية والثلج المجروش." },
+          "en": { "name": "Classic Mojito", "text": "Fresh lime with mint leaves, sugar, sparkling water and crushed ice." }
+        },
+        {
+          "price": 6000, "ml": 450, "extras": "fresh",
+          "ar": { "name": "موهيتو فراولة", "text": "فراولة مهروسة مع الليمون والنعناع والمياه الغازية، بطعم حلو وحامض." },
+          "en": { "name": "Strawberry Mojito", "text": "Crushed strawberries with lime, mint and sparkling water, sweet and sour." }
+        },
+        {
+          "price": 6500, "ml": 450, "extras": "fresh",
+          "ar": { "name": "بلو أوشن", "text": "شراب الحمضيات الأزرق الخالي من الكحول مع الليمون والأناناس والمياه الغازية." },
+          "en": { "name": "Blue Ocean", "text": "Alcohol-free blue citrus syrup with lemon, pineapple and sparkling water." }
+        },
+        {
+          "price": 7000, "ml": 400, "extras": "fresh",
+          "ar": { "name": "مانجو باشن", "text": "مانجو طبيعية ممزوجة بفاكهة الباشن فروت والثلج، بقوام غني ونكهة استوائية." },
+          "en": { "name": "Mango Passion", "text": "Natural mango blended with passion fruit and ice, rich and tropical." }
+        },
+        {
+          "price": 4500, "ml": 400, "extras": "fresh",
+          "ar": { "name": "ليمون ونعناع", "text": "عصير ليمون طبيعي مخفوق مع النعناع الطازج والثلج، مع إمكانية اختيار مستوى السكر." },
+          "en": { "name": "Lemon Mint", "text": "Fresh lemon juice blended with mint and ice. You choose how sweet." }
+        },
+        {
+          "price": 7500, "ml": 400, "extras": "smoothie",
+          "ar": { "name": "سموذي التوت", "text": "مزيج من التوت الأزرق والتوت الأحمر والفراولة والزبادي، بقوام كثيف ومنعش." },
+          "en": { "name": "Mixed Berry Smoothie", "text": "Blueberries, raspberries, strawberries and yoghurt, thick and refreshing." }
+        }
+      ]
+    },
+    {
+      "id": "sweets",
+      "ar": { "name": "الحلويات والمخبوزات", "line": "شيء حلو يرافق الفنجان." },
+      "en": { "name": "Desserts & Bakery", "line": "Something sweet to go with the cup." },
+      "items": [
+        {
+          "price": 8000, "g": 160, "piece": true, "tag": "signature", "extras": "dessert",
+          "ar": { "name": "تشيز كيك هيل", "text": "قاعدة بسكويت مقرمشة تعلوها طبقة جبن كريمية بنكهة الهيل، مغطاة بصوص الفستق الحلبي." },
+          "en": { "name": "Hail Cheesecake", "text": "A crisp biscuit base under creamy cardamom cheesecake, covered in pistachio sauce." }
+        },
+        {
+          "price": 8500, "g": 180, "piece": true, "extras": "dessert",
+          "ar": { "name": "سان سيباستيان", "text": "تشيز كيك مخبوز بسطح محمّر وقلب كريمي ناعم، يُقدّم مع صوص الشوكولاتة البلجيكية." },
+          "en": { "name": "San Sebastian", "text": "Baked cheesecake with a browned top and a soft, creamy centre, served with Belgian chocolate sauce." }
+        },
+        {
+          "price": 7500, "g": 170, "extras": "dessert",
+          "ar": { "name": "تيراميسو", "text": "طبقات من بسكويت السافوياردي المشبع بالإسبريسو وكريمة الماسكاربوني، تعلوها بودرة الكاكاو." },
+          "en": { "name": "Tiramisu", "text": "Layers of espresso-soaked savoiardi biscuits and mascarpone cream, dusted with cocoa." }
+        },
+        {
+          "price": 6500, "g": 120, "piece": true, "extras": "dessert",
+          "ar": { "name": "كروسان الفستق", "text": "كروسان فرنسي بطبقات زبدية هشة، محشو بكريمة الفستق ومزين بالفستق المجروش." },
+          "en": { "name": "Pistachio Croissant", "text": "A French croissant with crisp, buttery layers, filled with pistachio cream and topped with crushed pistachios." }
+        },
+        {
+          "price": 9000, "ice": true, "extras": "dessert",
+          "ar": { "name": "لافا كيك", "text": "كيكة شوكولاتة دافئة بقلب سائل، تُقدّم مع كرة آيس كريم الفانيلا والفراولة الطازجة." },
+          "en": { "name": "Chocolate Lava Cake", "text": "Warm chocolate cake with a molten centre, served with vanilla ice cream and fresh strawberry." }
+        },
+        {
+          "price": 6000, "g": 150, "piece": true, "extras": "dessert",
+          "ar": { "name": "كيكة التمر والجوز", "text": "كيكة طرية بالتمر العراقي والجوز المحمص، يُسكب عليها صوص التوفي الدافئ." },
+          "en": { "name": "Date & Walnut Cake", "text": "Soft cake with Iraqi dates and toasted walnuts, under warm toffee sauce." }
+        }
+      ]
+    }
+  ]
+}

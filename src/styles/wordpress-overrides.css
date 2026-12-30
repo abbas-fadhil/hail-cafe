@@ -1,0 +1,101 @@
+/* Differences between block markup and the standalone page */
+.hail .photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  max-width: none;
+}
+.hail .hero em {
+  font-style: normal;
+}
+.hail .acts {
+  gap: 8px 24px;
+  margin: 0;
+}
+.hail .wp-block-group {
+  margin-block: 0;
+}
+.hail .acts .txt,
+.hail .acts .txt:hover {
+  background: none;
+  color: inherit;
+  border: 0;
+  border-radius: 0;
+  padding: 12px 0;
+  font-weight: 600;
+  font-size: 16px;
+  text-decoration: underline;
+  text-underline-offset: 7px;
+}
+.hail .place .cap {
+  position: absolute;
+  inset-block-end: 22px;
+  inset-inline-end: var(--gut);
+  font-size: 13px;
+  line-height: 1.75;
+  background: #08110cb0;
+  padding: 2px 10px;
+  border-radius: 4px;
+  opacity: calc(var(--q, 1) * 4 - 3);
+}
+.hail .sign .hello {
+  font: 700 clamp(58px, 6vw, 92px)/1.3 var(--disp);
+  color: var(--leaf);
+}
+.hail .sign .row {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 12px 4px;
+  border-top: 1px solid #14261b26;
+}
+.hail .sign .hello + .row {
+  margin-top: 12px;
+  border-top-color: #14261b40;
+}
+.hail .sign .row.last {
+  border-bottom: 1px solid #14261b40;
+  margin-bottom: 24px;
+}
+.hail .sign .row p:first-child {
+  font-weight: 600;
+}
+.hail .sign .wp-block-buttons {
+  justify-content: center;
+}
+.hail .sign .wp-block-buttons:not(:has(a[href])) {
+  display: none;
+}
+.hail .sign .wp-block-buttons:has(a[href]) + .mapnote {
+  display: none;
+}
+.admin-bar .hail .top,
+.hail.admin-bar .top {
+  top: 32px;
+}
+@media (max-width: 782px) {
+  .hail.admin-bar .top {
+    top: 46px;
+  }
+}
+@media (max-width: 900px) {
+  .hail .hero .photo {
+    height: 72%;
+    object-position: 8% 50% !important;
+  }
+  .hail .place .photo {
+    object-position: 24% 50% !important;
+  }
+}
+.hail .cue::after {
+  content: "";
+  width: 1px;
+  height: 44px;
+  background: linear-gradient(var(--accent), transparent);
+  transform-origin: top;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .hail .cue::after {
+    animation: pull 2.2s infinite;
+  }
+}

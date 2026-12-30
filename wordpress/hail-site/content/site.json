@@ -1,0 +1,98 @@
+{
+ "ar": {
+  "title": "هَيل | كافيه للقهوة بالهيل",
+  "desc": "كافيه عراقي بالعمارة. قهوة مختصة بالهيل، ومنيو من ثلاثين صنفًا.",
+  "brand": "هَيل",
+  "skip": "تخطَّ إلى المحتوى",
+  "menu_label": "القائمة",
+  "f_top": "إلى الأعلى",
+  "menu": [
+   [
+    "المشروبات",
+    "#drinks"
+   ],
+   [
+    "المكان",
+    "#place"
+   ],
+   [
+    "قصتنا",
+    "#story"
+   ],
+   [
+    "زُر الفرع",
+    "#visit",
+    "زُرنا"
+   ]
+  ],
+  "taste": {
+   "d_slip": "ورقة طلبك",
+   "d_type": "القهوة",
+   "d_t1": "عراقية",
+   "d_t2": "أمريكانو",
+   "d_t3": "لاتيه هيل",
+   "d_hail": "الهيل",
+   "d_l1": "لمسة خفيفة",
+   "d_l2": "متوازن",
+   "d_l3": "واضح",
+   "d_rl": "لمسة هيل خفيفة|هيل متوازن|هيل واضح",
+   "d_sugar": "السكر",
+   "d_s1": "بدون",
+   "d_s2": "وسط",
+   "d_s3": "زيادة",
+   "d_rs": "بدون سكر|سكر وسط|سكر زيادة",
+   "d_copy": "انسخ الطلب",
+   "d_copied": "نُسخ. نراك في هَيل.",
+   "d_fail": "حدّد النص وانسخه.",
+   "brand": "هَيل"
+  }
+ },
+ "en": {
+  "title": "Hail | A cardamom coffee house",
+  "desc": "An Iraqi cafe in Amarah. Specialty coffee with cardamom, and a menu of thirty items.",
+  "brand": "Hail",
+  "skip": "Skip to content",
+  "menu_label": "Menu",
+  "f_top": "Back to top",
+  "menu": [
+   [
+    "Drinks",
+    "#drinks"
+   ],
+   [
+    "The place",
+    "#place"
+   ],
+   [
+    "Our name",
+    "#story"
+   ],
+   [
+    "Visit us",
+    "#visit",
+    "Visit"
+   ]
+  ],
+  "taste": {
+   "d_slip": "Your order slip",
+   "d_type": "Coffee",
+   "d_t1": "Iraqi",
+   "d_t2": "Americano",
+   "d_t3": "Hail Latte",
+   "d_hail": "Cardamom",
+   "d_l1": "a hint",
+   "d_l2": "balanced",
+   "d_l3": "bold",
+   "d_rl": "a hint of cardamom|balanced cardamom|bold cardamom",
+   "d_sugar": "Sugar",
+   "d_s1": "none",
+   "d_s2": "medium",
+   "d_s3": "sweet",
+   "d_rs": "no sugar|medium sugar|sweet",
+   "d_copy": "Copy my order",
+   "d_copied": "Copied. See you at Hail.",
+   "d_fail": "Select the text to copy it.",
+   "brand": "Hail"
+  }
+ }
+}

@@ -1,0 +1,230 @@
+/* taste builder */
+.drinks {
+  overflow: clip;
+  background: radial-gradient(circle at calc(50% + 24% * var(--m)) 58%, #54301aa6, transparent 46%)
+    var(--coffee);
+  padding: clamp(92px, 13vh, 150px) 0 clamp(56px, 8vh, 110px);
+}
+.drinks .wrap {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: clamp(8px, 2vh, 28px) clamp(32px, 6vw, 90px);
+  align-items: center;
+}
+.dhead h2 {
+  font-size: clamp(42px, 5vw, 78px);
+}
+.dhead p {
+  font-size: 20px;
+  max-width: 36ch;
+  margin-top: 12px;
+  color: #ecdfc8;
+}
+.cupstage {
+  position: relative;
+  aspect-ratio: 1;
+  grid-row: 2;
+  width: min(100%, 520px, 56vh);
+  justify-self: center;
+}
+.cup {
+  position: absolute;
+  inset: 15%;
+  transition: rotate 0.9s var(--ease);
+}
+.cup img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 34px 40px #0009);
+}
+.milk {
+  position: absolute;
+  inset: 10.5%;
+  border-radius: 50%;
+  background: radial-gradient(circle at 42% 38%, #ecd0a4, #c69561 62%, #a87446);
+  opacity: 0;
+  scale: 0.3;
+  transition:
+    opacity 0.6s,
+    scale 0.9s var(--ease);
+}
+.cupstage[data-t="3"] .milk {
+  opacity: 0.93;
+  scale: 1;
+}
+.cupstage[data-t="2"] .cup img {
+  filter: brightness(0.72) saturate(1.1) drop-shadow(0 34px 40px #0009);
+}
+.ring {
+  position: absolute;
+  inset: 0;
+}
+.ring img {
+  position: absolute;
+  inset-block-start: calc(50% - 40px);
+  left: calc(50% - 40px);
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  transform: rotate(var(--a)) translateY(calc(var(--r) * -1)) rotate(var(--s));
+  transition:
+    opacity 0.5s,
+    transform 0.9s var(--ease);
+}
+.slip {
+  grid-row: 1 / span 2;
+  grid-column: 2;
+  background: var(--paper);
+  color: var(--ink);
+  padding: clamp(22px, 3.4vh, 46px) clamp(22px, 3vw, 44px) 40px;
+  display: grid;
+  gap: clamp(12px, 1.9vh, 22px);
+  rotate: calc(1.4deg * var(--m));
+  box-shadow: 0 40px 80px #0007;
+  clip-path: polygon(
+    0 0,
+    100% 0,
+    100% calc(100% - 14px),
+    95% 100%,
+    90% calc(100% - 14px),
+    85% 100%,
+    80% calc(100% - 14px),
+    75% 100%,
+    70% calc(100% - 14px),
+    65% 100%,
+    60% calc(100% - 14px),
+    55% 100%,
+    50% calc(100% - 14px),
+    45% 100%,
+    40% calc(100% - 14px),
+    35% 100%,
+    30% calc(100% - 14px),
+    25% 100%,
+    20% calc(100% - 14px),
+    15% 100%,
+    10% calc(100% - 14px),
+    5% 100%,
+    0 calc(100% - 14px)
+  );
+}
+.slip h3 {
+  font: 700 32px/1.4 var(--disp);
+  border-bottom: 1px dashed #14261b80;
+  padding-bottom: 12px;
+}
+.slip fieldset {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  min-width: 0;
+}
+.slip legend,
+.field label {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.slip fieldset label {
+  position: relative;
+  cursor: pointer;
+}
+.slip input[type="radio"] {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  cursor: pointer;
+}
+.slip fieldset span {
+  display: block;
+  padding: 9px 20px;
+  border: 1px solid #14261b80;
+  border-radius: 99px;
+  transition:
+    background 0.25s,
+    color 0.25s;
+}
+.slip :checked + span {
+  background: var(--ink);
+  color: var(--paper);
+}
+.slip fieldset label:hover span {
+  border-color: var(--ink);
+}
+.field {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+}
+.field label {
+  grid-column: 1/-1;
+  margin: 0;
+}
+.field output {
+  min-width: 92px;
+  text-align: end;
+  font-weight: 600;
+  color: #435e22;
+}
+.slip input[type="range"] {
+  width: 100%;
+  height: 48px;
+  margin: 0;
+  appearance: none;
+  background: none;
+  cursor: pointer;
+}
+/* The slider: a cardamom pod on a three-stop track. --v is 0, .5 or 1 */
+.slip input[type="range"]::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 6px;
+  background: linear-gradient(to var(--end), var(--leaf) calc(var(--v, 0.5) * 100%), #14261b2e 0);
+}
+.slip input[type="range"]::-moz-range-track {
+  height: 6px;
+  border-radius: 6px;
+  background: linear-gradient(to var(--end), var(--leaf) calc(var(--v, 0.5) * 100%), #14261b2e 0);
+}
+.slip input[type="range"]::-webkit-slider-thumb {
+  appearance: none;
+  width: 52px;
+  height: 48px;
+  margin-top: -21px;
+  border: 0;
+  background: var(--pod) center / contain no-repeat;
+  filter: drop-shadow(0 4px 5px #0005);
+}
+.slip input[type="range"]::-moz-range-thumb {
+  width: 52px;
+  height: 48px;
+  border: 0;
+  background: var(--pod) center / contain no-repeat;
+  filter: drop-shadow(0 4px 5px #0005);
+}
+.result {
+  font: 700 25px/1.6 var(--disp);
+  border-top: 1px dashed #14261b80;
+  padding-top: 12px;
+}
+.slip .btn {
+  justify-self: start;
+}
+.status {
+  min-height: 1.7em;
+  margin-top: -6px;
+  font-size: 15px;
+}
+.note {
+  font-size: 15px;
+  color: #dcc9ab;
+  grid-column: 1/-1;
+}
+/* Latin lines run longer: keep the English slip as compact as the Arabic one */
+[dir="ltr"] .dhead h2 {
+  font-size: clamp(38px, 4.1vw, 66px);
+}
+[dir="ltr"] .result {
+  font-size: 21px;
+}

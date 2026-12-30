@@ -1,0 +1,160 @@
+/* visit: a swinging door sign */
+.visit {
+  background: var(--night);
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  align-items: center;
+  overflow: clip;
+  padding: 110px 0 90px;
+}
+.visit::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(var(--away), #0a140ee0, #0a140e4d 58%, transparent),
+    linear-gradient(var(--night), transparent 26%, transparent 74%, #0a140e);
+}
+.visit .wrap {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px 6vw;
+  align-items: center;
+}
+.vcopy {
+  grid-column: 2;
+}
+.hang {
+  grid-column: 1;
+  grid-row: 1;
+}
+[dir] .vcopy {
+  grid-column: 1;
+}
+[dir] .hang {
+  grid-column: 2;
+}
+.vcopy h2 {
+  font-size: clamp(50px, 6.6vw, 120px);
+}
+.vcopy p {
+  font-size: 22px;
+  margin-top: 10px;
+}
+.hang {
+  position: relative;
+  padding-top: 120px;
+  background: radial-gradient(
+    circle at 50% 7px,
+    #fff3cf,
+    var(--accent) 5px,
+    #8d6a26 7px,
+    transparent 8px
+  ); /* the nail */
+  transform-origin: 50% 0;
+  rotate: var(--swing, 0deg);
+}
+.hang::before,
+.hang::after {
+  content: "";
+  position: absolute;
+  top: 6px;
+  left: 50%;
+  height: 2px;
+  width: min(36%, 190px);
+  background: var(--accent);
+  transform-origin: 0 0;
+}
+.hang::before {
+  transform: rotate(41deg);
+}
+.hang::after {
+  transform: rotate(139deg);
+}
+.sign {
+  background: var(--paper);
+  color: var(--ink);
+  padding: clamp(26px, 3vw, 44px);
+  border-radius: 10px;
+  box-shadow: 0 40px 90px #000a;
+  outline: 1px solid #14261b55;
+  outline-offset: -12px;
+  text-align: center;
+  max-width: 470px;
+  margin-inline: auto;
+}
+.sign b {
+  font: 700 clamp(58px, 6vw, 92px)/1.3 var(--disp);
+  color: var(--leaf);
+  display: block;
+}
+.sign dl {
+  border-block: 1px solid #14261b40;
+  margin: 12px 0 24px;
+}
+.sign dl > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 12px 4px;
+}
+.sign dl > div + div {
+  border-top: 1px solid #14261b26;
+}
+.sign dt {
+  font-weight: 600;
+}
+.sign .btn {
+  background: var(--ink);
+  color: var(--paper);
+}
+.mapnote {
+  font-size: 15px;
+  min-height: 1.7em;
+  margin-top: 10px;
+}
+footer {
+  background: #060d09;
+  padding: 40px var(--gut);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 34px;
+  align-items: center;
+}
+footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 26px;
+}
+footer a:not(.mark) {
+  text-decoration: none;
+  line-height: 44px;
+}
+footer a:hover {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+footer p {
+  flex-basis: 100%;
+  font-size: 14px;
+  color: #b9b69f;
+}
+/* the designer's signature */
+footer .by {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 14px;
+  margin-top: 10px;
+  padding-top: 18px;
+  border-top: 1px solid #f5efe02e;
+  font-size: 16px;
+  color: var(--paper);
+}
+footer .by b {
+  font: 700 34px/1.5 var(--disp);
+  color: var(--accent);
+}

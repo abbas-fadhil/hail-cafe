@@ -1,0 +1,70 @@
+/* place: the arch opens to full view */
+.place {
+  background: var(--paper);
+  color: var(--paper);
+}
+.place .stage {
+  position: relative;
+  min-height: 100vh;
+  min-height: 100svh;
+  overflow: clip;
+}
+.window {
+  position: absolute;
+  inset: 0;
+  overflow: clip;
+}
+.window::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(var(--away), #08110cd9, #08110c40 45%, transparent 65%);
+}
+.ptext {
+  position: absolute;
+  inset-inline-start: var(--gut);
+  inset-block-end: 12vh;
+  width: min(46vw, 680px);
+}
+.ptext h2 {
+  font-size: clamp(46px, 6.4vw, 118px);
+}
+.ptext h2 span {
+  display: block;
+}
+.ptext p {
+  font-size: clamp(17px, 1.4vw, 22px);
+  max-width: 34ch;
+  margin-top: 16px;
+}
+.place small {
+  position: absolute;
+  inset-block-end: 22px;
+  inset-inline-end: var(--gut);
+  font-size: 13px;
+  background: #08110cb0;
+  padding: 2px 10px;
+  border-radius: 4px;
+  opacity: calc(var(--q, 1) * 4 - 3); /* belongs to the photo: appears once it fills the view */
+}
+.motion .place {
+  height: 260vh;
+}
+.motion .place .stage {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  height: 100svh;
+}
+.motion .window {
+  clip-path: inset(var(--t, 18%) var(--i, 34%) var(--b, 14%) round var(--rad, 50vw) var(--rad, 50vw) 0 0);
+}
+.motion .window .photo {
+  transform: translateX(calc(var(--shift, 14%) * var(--m) * (1 - var(--q, 0)))) scaleX(var(--m))
+    scale(calc(1.25 - 0.25 * var(--q, 0)));
+}
+.motion .ptext h2 span,
+.motion .ptext p {
+  opacity: var(--o, 0);
+  translate: 0 var(--y, 50px);
+}

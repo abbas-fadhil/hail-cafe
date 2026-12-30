@@ -1,0 +1,1 @@
+{"name":"hail-build","private":true,"type":"module","dependencies":{"rtlcss":"^4"},"devDependencies":{"@prettier/plugin-php":"^0.26.0","playwright-core":"^1.66.1","prettier":"^3.10.3"},"scripts":{}}

@@ -1,0 +1,94 @@
+/* pod journey */
+.journey {
+  background: var(--night);
+}
+.journey canvas {
+  display: none;
+}
+.journey .steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+  padding: 120px var(--gut);
+}
+.journey .step img {
+  height: 150px;
+  object-fit: contain;
+}
+.journey h2 {
+  font-size: clamp(34px, 3.2vw, 56px);
+}
+.motion .journey h2 {
+  font-size: clamp(38px, 5vw, 92px);
+}
+.journey .step p {
+  font-size: clamp(17px, 1.5vw, 23px);
+  max-width: 28ch;
+  margin-top: 14px;
+  color: #dcd8c6;
+}
+.motion .journey {
+  height: 480vh;
+}
+.motion .journey .stage {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  height: 100svh;
+  overflow: clip;
+}
+.motion .journey canvas {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.motion .journey .steps {
+  position: absolute;
+  inset: 0;
+  display: block;
+  padding: 0;
+}
+.motion .journey .step img {
+  display: none;
+}
+.motion .journey .step {
+  position: absolute;
+  inset-inline-start: var(--gut);
+  inset-block-start: 50%;
+  width: min(38vw, 560px);
+  translate: 0 calc(-50% + var(--y, 60px));
+  opacity: var(--o, 0);
+}
+
+/* Progress along the four steps, filled by --j (0 to 1) */
+.rail {
+  position: absolute;
+  inset-inline-start: var(--gut);
+  inset-block-end: clamp(34px, 7vh, 70px);
+  display: flex;
+  gap: 10px;
+  width: min(38vw, 260px);
+}
+.rail i {
+  --from: 0;
+  flex: 1;
+  height: 3px;
+  border-radius: 3px;
+  background: linear-gradient(var(--accent), var(--accent)) no-repeat #f5efe033;
+  background-position: right;
+  background-size: calc(clamp(0, var(--j, 0) * 4 - var(--from), 1) * 100%) 100%;
+}
+[dir="ltr"] .rail i {
+  background-position: left;
+}
+.rail i:nth-child(2) {
+  --from: 1;
+}
+.rail i:nth-child(3) {
+  --from: 2;
+}
+.rail i:nth-child(4) {
+  --from: 3;
+}

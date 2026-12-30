@@ -1,0 +1,102 @@
+/* about the cafe: the text, the facts and the rooms */
+.about-us {
+  background: var(--paper);
+  color: var(--ink);
+  padding: clamp(110px, 17vh, 180px) 0 clamp(30px, 5vh, 60px);
+}
+.about-us .intro-text {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 30px 7vw;
+  align-items: end;
+}
+.about-us h2 {
+  font-size: clamp(44px, 5vw, 80px);
+}
+.about-us .lead {
+  margin-top: 14px;
+  font-size: clamp(20px, 1.7vw, 25px);
+  line-height: 1.8;
+}
+.about-us ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid #14261b;
+}
+.about-us li {
+  padding: 13px 0;
+  font-weight: 600;
+  border-bottom: 1px solid #14261b33;
+}
+.rooms {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(26px, 4vh, 44px) clamp(14px, 1.8vw, 26px);
+  margin-top: clamp(40px, 7vh, 80px);
+}
+.rooms figure {
+  margin: 0;
+}
+.rooms figure:first-child {
+  grid-column: 1 / -1;
+}
+.rooms div {
+  overflow: clip;
+  border-radius: 14px;
+  aspect-ratio: 4 / 3;
+}
+.rooms figure:first-child div {
+  aspect-ratio: 2 / 1;
+}
+.rooms img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.rooms figcaption {
+  margin-top: 10px;
+  font-size: 16px;
+}
+/* The arched door of the old houses, on the two smaller rooms */
+.rooms figure:not(:first-child) div {
+  border-radius: 50% 50% 14px 14px / 34% 34% 14px 14px;
+}
+@media (max-width: 900px) {
+  .about-us .intro-text {
+    grid-template-columns: 1fr;
+  }
+  .rooms figure:first-child div {
+    aspect-ratio: 4 / 3;
+  }
+}
+@media (max-width: 620px) {
+  .rooms {
+    grid-template-columns: 1fr;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    @keyframes drift {
+      from {
+        transform: scale(1.14) translateY(-4%);
+      }
+      to {
+        transform: scale(1.14) translateY(4%);
+      }
+    }
+    .rooms img {
+      animation: drift linear both;
+      animation-timeline: view();
+    }
+  }
+}
+/* "The place" on upright screens: its own tall photo, so the hall is not cropped */
+@media (max-width: 900px) and (max-aspect-ratio: 4/5) {
+  .window .table {
+    --shift: 0%;
+    background-image: var(--hall-phone);
+    background-position: 50% 30%;
+  }
+}
